@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: gray;
+}
+
+.first-div{
+    height: 200px;
+    width: 150px;
+    background-color: black;
+    position: relative;
+    overflow: hidden;
+     border-radius: 10px;
+    
+}
+
+.first-div::before{
+    content: "";
+    height: 250px;
+    width: 80px;
+    background-image: linear-gradient(red, blue, green, lime, blue);
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(0deg);
+    transform-origin: center;
+    animation: anim 2s linear infinite;
+    z-index: 1;
+}
+.first-div::after{
+    content: "";
+    position: absolute;
+    inset: 3px;
+    background-color: black;
+    z-index: 2;
+}
+
+
+
+@keyframes anim{
+    
+         0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+    }
+   
